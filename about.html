@@ -37,7 +37,11 @@
       background-repeat: no-repeat; background-size: 100% 100%;
       background-attachment: fixed;
     }
-    body.about-page::after { mix-blend-mode: overlay; opacity: .12; }
+    body.about-page::after { mix-blend-mode: overlay; opacity: .05; }
+    body.about-page .bio-panel { background: #171a10; border: 1px solid #3a3722; padding: 42px 44px; box-shadow: 0 24px 60px rgba(0, 0, 0, .35); align-self: start; }
+    body.about-page .bio-panel p { color: #f2e9d8; font-size: 1.07rem; line-height: 1.8; }
+    body.about-page .bio-panel .eyebrow { color: var(--accent-light); }
+    @media (max-width: 760px) { body.about-page .bio-panel { padding: 30px 24px; } }
     body.about-page ::selection { background: #7a1f2b; color: #f2e9d8; }
     body.about-page .site-header { background: rgba(18, 20, 14, .86); }
     body.about-page .site-header.scrolled { box-shadow: 0 12px 34px rgba(0, 0, 0, .35); }
@@ -80,7 +84,7 @@
         <div class="collage">
           <img class="main" src="images/sunny-lookout.jpg" alt="Sunny Dhiman at a cliff lookout at sunset, holding his fur hood against the wind" loading="lazy">
         </div>
-        <div>
+        <div class="bio-panel">
           <p class="eyebrow">The honest version</p>
           <h2>Hi, I'm Sunny.</h2>
           <p>I'm Sunny. I love travelling — new places, new light, new people. It's not separate from my work. It's why my photographs look the way they do.</p>
