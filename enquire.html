@@ -3,7 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f3ec">
+  <meta name="geo.region" content="CA-ON">
+  <meta name="geo.placename" content="Brampton, Ontario">
+  <meta name="theme-color" content="#0e0c09">
   <title>Inquire | Sunny Dhiman Editions, Luxury Wedding Photography</title>
   <meta name="description" content="Inquire about your wedding date with Sunny Dhiman Editions — luxury wedding photographer in Toronto & the GTA, available worldwide. Only four weddings a month; personal reply within 48 hours.">
   <link rel="canonical" href="https://www.sunnydhimaneditions.com/enquire.html">
@@ -18,15 +20,34 @@
   <meta name="twitter:title" content="Inquire | Sunny Dhiman Editions, Luxury Wedding Photography">
   <meta name="twitter:description" content="Inquire about your wedding date with Sunny Dhiman Editions — luxury wedding photographer in Toronto & the GTA, available worldwide. Only four weddings a month; personal reply within 48 hours.">
   <meta name="twitter:image" content="https://www.sunnydhimaneditions.com/images/og-enquire.jpg">
-
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=38">
+  <link rel="stylesheet" href="styles.css?v=40">
   <link rel="stylesheet" href="depth.css?v=2">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Do you pose us?", "acceptedAnswer": { "@type": "Answer", "text": "No. I photograph what's actually happening — the tears, the mess, the good stuff. When I need you somewhere, I'll put you in the good light and let the moment happen. Nothing stiff, nothing repeated for my camera." } },
+      { "@type": "Question", "name": "How many photos do we get?", "acceptedAnswer": { "@type": "Answer", "text": "Between 1,000 and 1,500+, depending on the collection — every single one edited by hand, one at a time. Never batch-stamped, never rushed through a preset." } },
+      { "@type": "Question", "name": "When do we see them?", "acceptedAnswer": { "@type": "Answer", "text": "Previews within 48 hours, while the day is still buzzing. Then the full gallery, edited properly and in order — this is the part I refuse to hurry." } },
+      { "@type": "Question", "name": "Do you travel?", "acceptedAnswer": { "@type": "Answer", "text": "Constantly. I'm based in Toronto, and my next destination is wherever your wedding is — six countries so far. Travel inside the GTA is included; beyond that, travel is at cost. No markups, no mystery fees." } },
+      { "@type": "Question", "name": "What does booking actually take?", "acceptedAnswer": { "@type": "Answer", "text": "A signed contract and a 25% retainer. The retainer is non-refundable because your date comes off the calendar for everyone else. The balance is due by your wedding day. That's it — no surprises after." } },
+      { "@type": "Question", "name": "What if it rains?", "acceptedAnswer": { "@type": "Answer", "text": "Then we get the good stuff. Rain is free atmosphere — some of my favourite frames are storms. I don't melt, and neither does my gear." } }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash-inner">
+      <span class="splash-name">SUNNY DHIMAN</span>
+      <span class="splash-sub">EDITIONS</span>
+    </div>
+  </div>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html"><span class="brand-name">SUNNY DHIMAN</span><span class="brand-sub">EDITIONS</span></a>
@@ -47,33 +68,23 @@
     <section class="page-hero">
       <div class="wrap">
         <p class="eyebrow">Inquire</p>
-        <h1>Tell me about the two of you</h1>
-        <p>I only take four weddings a month, so yes — I read every one of these myself. Tell me about the two of you, the real version, not the brochure version. It changes the photographs, trust me. One thing before you start: full-day coverage begins at $10,000. If that's in range, we should talk.</p>
+        <h1>Tell me about the <em>two of you</em></h1>
+        <p>I only take four weddings a month, so yes — I read every one of these myself. Tell me about the two of you, the real version, not the brochure version. It changes the photographs, trust me. One thing before you start: collections start at $5,200. If that's in range, we should talk.</p>
       </div>
       <img class="bleed-wide" style="margin-top:36px" src="images/couple-red-3.jpg" alt="Couple laughing together on a wooden bridge" loading="lazy">
     </section>
+
     <section style="padding-top:0">
-      <div class="wrap narrow">
-        <form class="form" id="inquiry-form" novalidate>
-          <div><label for="f-name">Your names</label><input id="f-name" name="name" autocomplete="name" required></div>
-          <div><label for="f-email">Email *</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-          <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
-          <div><label for="f-date">Wedding date</label><input id="f-date" name="wedding_date" type="date"></div>
-          <div class="full"><label for="f-venue">Location / venue</label><input id="f-venue" name="venue"></div>
-          <div><label for="f-planner">Planner's name (if you have one)</label><input id="f-planner" name="planner"></div>
-          <div><label for="f-guests">Guest count</label>
-            <select id="f-guests" name="guests"><option value="">Select</option><option>Under 100</option><option>100 to 200</option><option>200 to 350</option><option>350+</option></select></div>
-          <div><label for="f-budget">Photography budget</label>
-            <select id="f-budget" name="budget"><option value="">Select</option><option>$10,000 to $15,000</option><option>$15,000 to $25,000</option><option>$25,000+</option></select></div>
-          <div class="full"><label for="f-source">How did you hear about us?</label>
-            <select id="f-source" name="source"><option value="">Select</option><option>Instagram</option><option>Google</option><option>Planner or venue</option><option>A friend or past couple</option><option>Other</option></select></div>
-          <div class="full"><label for="f-why">Why would you like Sunny to photograph your wedding?</label><textarea id="f-why" name="why_sunny"></textarea></div>
-          <div class="full"><label for="f-msg">Tell me about your day</label><textarea id="f-msg" name="message"></textarea></div>
-          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="full"><button class="btn" type="submit">Send inquiry</button>
-            <p class="form-status" id="form-status" role="status"></p></div>
-        </form>
-        <p style="margin-top:40px;color:var(--muted)">Two days and no reply? Write again — messages do get lost, and I'd rather hear from you twice than not at all. Rather just email? Write to <a href="mailto:info@sunnydhimaneditions.com">info@sunnydhimaneditions.com</a>, or follow <a href="https://www.instagram.com/sunnydhimaneditions" target="_blank" rel="noopener">@sunnydhimaneditions</a> on Instagram.</p>
+      <div class="wrap">
+        <div class="center" style="margin-bottom:36px">
+          <p class="eyebrow">What happens next</p>
+          <h2>Three steps. <em>No mystery.</em></h2>
+        </div>
+        <div class="cards">
+          <div class="card"><p class="t-name">01 — You inquire</p><h3>I reply myself</h3><p>Fill in the form below — two minutes, tops. I reply personally, usually within 48 hours, and tell you straight if your date is free.</p></div>
+          <div class="card"><p class="t-name">02 — We talk</p><h3>15 minutes, that's it</h3><p>A short call. You ask me anything, I ask about the day, and I give you an exact number in writing. No pressure, no sales script.</p></div>
+          <div class="card"><p class="t-name">03 — You book</p><h3>Contract + 25% retainer</h3><p>Sign the contract, send the retainer, and your date comes off the calendar for everyone else. The balance isn't due until your wedding day.</p></div>
+        </div>
       </div>
     </section>
 
@@ -91,8 +102,35 @@
         </div>
       </div>
     </section>
+
+    <section style="padding-top:0">
+      <div class="wrap narrow">
+        <p class="eyebrow">The form</p>
+        <h2 style="margin-bottom:34px">Your date, <em>your words.</em></h2>
+        <form class="form" id="enquiry-form" novalidate>
+          <div><label for="f-name">Your names</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div><label for="f-email">Email *</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div><label for="f-date">Wedding date</label><input id="f-date" name="wedding_date" type="date"></div>
+          <div class="full"><label for="f-venue">Location / venue</label><input id="f-venue" name="venue"></div>
+          <div><label for="f-planner">Planner's name (if you have one)</label><input id="f-planner" name="planner"></div>
+          <div><label for="f-guests">Guest count</label>
+            <select id="f-guests" name="guests"><option value="">Select</option><option>Under 100</option><option>100 to 200</option><option>200 to 350</option><option>350+</option></select></div>
+          <div><label for="f-budget">Photography budget</label>
+            <select id="f-budget" name="budget"><option value="">Select</option><option>$5,200 to $7,200</option><option>$7,200 to $9,600</option><option>$9,600 to $15,000</option><option>$15,000+</option></select></div>
+          <div class="full"><label for="f-source">How did you hear about us?</label>
+            <select id="f-source" name="source"><option value="">Select</option><option>Instagram</option><option>Google</option><option>Planner or venue</option><option>A friend or past couple</option><option>Other</option></select></div>
+          <div class="full"><label for="f-why">Why would you like Sunny to photograph your wedding?</label><textarea id="f-why" name="why_sunny"></textarea></div>
+          <div class="full"><label for="f-msg">Tell me about your day</label><textarea id="f-msg" name="message"></textarea></div>
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="full"><button class="btn" type="submit">Send inquiry</button>
+            <p class="form-status" id="form-status" role="status"></p></div>
+        </form>
+        <p style="margin-top:40px;color:var(--muted)">Two days and no reply? Write again — messages do get lost, and I'd rather hear from you twice than not at all. Rather just email? Write to <a href="mailto:info@sunnydhimaneditions.com">info@sunnydhimaneditions.com</a>, or follow <a href="https://www.instagram.com/sunnydhimaneditions" target="_blank" rel="noopener">@sunnydhimaneditions</a> on Instagram.</p>
+      </div>
+    </section>
   </main>
-    <footer class="site-footer">
+  <footer class="site-footer">
     <div class="wrap">
       <nav class="footer-giant" aria-label="Quick links">
         <a href="enquire.html">Inquire</a>
