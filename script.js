@@ -1,6 +1,6 @@
-// Paste your Formspree form URL here (for example "https://formspree.io/f/abcdwxyz").
-// Until it is set, the enquiry form opens the visitor's email app instead.
-const FORM_ENDPOINT = "";
+// FormSubmit AJAX endpoint — submissions are emailed to the studio Gmail.
+// (Was empty until 2026-12-15: the form fell back to the visitor's mail app, which lost inquiries.)
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/sunnydhimaneditions@gmail.com";
 const EMAIL = "info@sunnydhimaneditions.com";
 
 document.getElementById("year").textContent = new Date().getFullYear();

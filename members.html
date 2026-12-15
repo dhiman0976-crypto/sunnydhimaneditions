@@ -96,14 +96,23 @@
       </div>
     </section>
     <script>
-      document.getElementById('circle-form').addEventListener('submit', function (e) {
+      document.getElementById('circle-form').addEventListener('submit', async function (e) {
         e.preventDefault();
         var f = e.target, status = document.getElementById('circle-status');
         if (!f.email.value || !f.email.checkValidity()) { status.textContent = 'Please add a valid email so I can reply.'; f.email.focus(); return; }
-        var lines = ['Name: ' + f.name.value, 'Email: ' + f.email.value, 'Phone: ' + f.phone.value, 'First session: ' + f.interest.value, '', f.message.value];
-        location.href = 'mailto:info@sunnydhimaneditions.com?subject=' + encodeURIComponent('Circle account request — ' + (f.name.value || 'new member')) + '&body=' + encodeURIComponent(lines.join('
-'));
-        status.textContent = 'Your email app is opening — just hit send, and I will set up your account personally.';
+        status.textContent = 'Sending...';
+        try {
+          var data = new FormData(f);
+          data.append('_subject', 'Circle account request \u2014 ' + (f.name.value || 'new member'));
+          var res = await fetch('https://formsubmit.co/ajax/sunnydhimaneditions@gmail.com', { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+          if (!res.ok) throw new Error();
+          f.reset();
+          status.textContent = 'Thank you. I will set up your account personally and write back \u2014 usually within 48 hours.';
+        } catch (err) {
+          var lines = ['Name: ' + f.name.value, 'Email: ' + f.email.value, 'Phone: ' + f.phone.value, 'First session: ' + f.interest.value, '', f.message.value];
+          location.href = 'mailto:info@sunnydhimaneditions.com?subject=' + encodeURIComponent('Circle account request \u2014 ' + (f.name.value || 'new member')) + '&body=' + encodeURIComponent(lines.join('\n'));
+          status.textContent = 'Your email app is opening \u2014 just hit send, and I will set up your account personally.';
+        }
       });
     </script>
   </main>
