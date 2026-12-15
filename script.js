@@ -202,13 +202,23 @@ if (form) {
 
     data.append("_subject", subject);
     status.textContent = "Sending...";
+    const mailtoFallback = () => {
+      const lines = [];
+      for (const [k, v] of data.entries()) if (v && k !== "_gotcha" && k !== "_subject") lines.push(`${k.replace("_", " ")}: ${v}`);
+      status.textContent = "The form service hiccuped — opening your email app so your inquiry still reaches Sunny.";
+      location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\n"))}`;
+    };
     try {
       const res = await fetch(FORM_ENDPOINT, { method: "POST", body: data, headers: { Accept: "application/json" } });
-      if (!res.ok) throw new Error();
+      let ok = res.ok;
+      if (ok) {
+        try { const j = await res.json(); if (j && j.success !== undefined) ok = String(j.success) === "true"; } catch {}
+      }
+      if (!ok) throw new Error();
       form.reset();
       status.textContent = "Thank you. Sunny will reply personally within 48 hours.";
     } catch {
-      status.textContent = `Something went wrong. Please email ${EMAIL} directly.`;
+      mailtoFallback();
     }
   });
 }
