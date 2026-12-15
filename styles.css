@@ -475,3 +475,18 @@ html, body { overflow-x: clip; }
 .mosaic figure.reveal { transition: opacity .8s ease-out; transform: none; }
 .mosaic figure:nth-child(odd).reveal, .mosaic figure:nth-child(even).reveal { transform: none; }
 .mosaic figure.reveal.in { transform: none; }
+
+/* Homepage hero — words first (attention pass, 2026-12-15):
+   solid black stage, nothing behind the words, one gold word, one gold button.
+   The film moved to its own band below so it never competes with the text. */
+.hero { background: #100d09; align-items: center; min-height: 94svh; padding: 150px 0 110px; }
+.hero::after { display: none; }
+.hero h1 { font-size: clamp(3.6rem, 10vw, 8.6rem); line-height: .98; letter-spacing: -.015em; max-width: 11em; }
+.hero .eyebrow { font-size: .78rem; letter-spacing: .34em; }
+.hero p { font-size: 1.14rem; line-height: 1.75; max-width: 600px; }
+.hero .btn.solid { background: var(--accent); border-color: var(--accent); color: #171106; }
+.hero .btn.solid:hover { background: var(--accent-light); border-color: var(--accent-light); color: #171106; }
+.hero .btn.quiet { background: transparent; color: #f3ead9; border-color: rgba(243, 234, 217, .45); }
+.hero .btn.quiet:hover { border-color: #f3ead9; color: #fff; }
+.hero-film { position: relative; height: 64vh; min-height: 380px; overflow: hidden; background: #100d09; }
+.home-page h2 { font-size: clamp(2.4rem, 5.2vw, 4rem); }

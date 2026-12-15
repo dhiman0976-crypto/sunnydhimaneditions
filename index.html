@@ -28,7 +28,7 @@
   <link rel="preload" as="video" href="images/hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
   <link rel="preload" as="image" href="images/hero-motion.webp">
   <link rel="preload" as="video" href="images/hero.mp4" type="video/mp4" media="(min-width: 768px)">
-  <link rel="stylesheet" href="styles.css?v=36">
+  <link rel="stylesheet" href="styles.css?v=37">
   <link rel="stylesheet" href="depth.css?v=2">
   <script type="application/ld+json">
   {
@@ -73,7 +73,7 @@
   }
   </script>
 </head>
-<body>
+<body class="home-page">
   <div class="splash" id="splash" aria-hidden="true">
     <div class="splash-inner">
       <span class="splash-name">SUNNY DHIMAN</span>
@@ -97,18 +97,21 @@
   </header>
   <main>
     <section class="hero">
-      <video class="hero-media" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/hero-poster.jpg" src="images/hero-mobile.mp4" aria-hidden="true"></video>
-      <script>if (window.innerWidth >= 768 && !(navigator.connection && navigator.connection.saveData)) { document.querySelector(".hero-media").src = "images/hero.mp4"; }</script>
-      <img class="hero-motion" src="images/hero-motion.webp" alt="" aria-hidden="true">
       <div class="wrap">
         <p class="eyebrow">Toronto wedding photographer — available worldwide</p>
         <h1>The day will pass. The <em>feeling</em> won't.</h1>
         <p>You've probably read ten photographer websites today and they all said the same thing — timeless, romantic, "capturing your special day." This isn't one of those. I don't pose you, I don't make you repeat moments for my camera, and I photograph what's actually happening — the tears, the mess, the good stuff. That's what you'll care about in fifty years.</p>
         <div class="actions">
-          <a class="btn light" href="portfolio.html">Explore the portfolio</a>
-          <a class="btn light" style="background:transparent;color:#f3ead9;border-color:#f3ead9" href="enquire.html">Inquire</a>
+          <a class="btn solid" href="enquire.html">Inquire</a>
+          <a class="btn quiet" href="portfolio.html">Explore the portfolio</a>
         </div>
       </div>
+    </section>
+
+    <section class="hero-film" aria-hidden="true">
+      <video class="hero-media" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/hero-poster.jpg" src="images/hero-mobile.mp4"></video>
+      <script>if (window.innerWidth >= 768 && !(navigator.connection && navigator.connection.saveData)) { document.querySelector(".hero-film .hero-media").src = "images/hero.mp4"; }</script>
+      <img class="hero-motion" src="images/hero-motion.webp" alt="">
     </section>
 
 <section class="pin-scroll" id="pinScroll" aria-label="Selected photographs">
