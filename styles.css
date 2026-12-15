@@ -275,7 +275,7 @@ details p { color: var(--muted); margin: 12px 0 4px; max-width: 640px; }
 .form input:focus, .form select:focus, .form textarea:focus { outline: none; border-bottom-color: var(--accent); }
 
 /* Footer — the one dark anchor */
-.site-footer { background: #16130f; color: #cfc6bb; padding: 90px 0 40px; font-size: .92rem; }
+.site-footer { background: #16130f; color: #cfc6bb; padding: 72px 0 30px; font-size: .92rem; }
 .footer-giant { display: flex; flex-wrap: wrap; gap: 18px clamp(24px, 6vw, 84px); padding-bottom: 48px; margin-bottom: 48px; border-bottom: 1px solid #2b251e; }
 .footer-giant a { font-family: var(--serif); font-size: clamp(2.1rem, 6vw, 4.3rem); line-height: 1; color: #f3ead9; text-decoration: none; transition: color .35s, letter-spacing .35s; }
 .footer-giant a:hover { color: var(--accent-light); letter-spacing: .015em; }
@@ -447,7 +447,8 @@ html, body { overflow-x: clip; }
 .footer-links li { margin-bottom: 10px; }
 .footer-links a { font-size: 1rem; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 14px 30px; flex-wrap: wrap; border-top: 1px solid #2b251e; margin-top: 54px; padding: 26px 0 30px; }
-.footer-bottom .copy { margin: 0; }
+.footer-bottom .copy { margin: 0; border-top: 0; padding-top: 0; }
+.footer-mega { font-family: var(--serif); font-size: clamp(3.2rem, 11vw, 10rem); line-height: .92; letter-spacing: .05em; text-align: center; white-space: nowrap; color: rgba(243, 234, 217, .05); -webkit-text-stroke: 1px #55482f; margin: 58px 0 4px; user-select: none; }
 
 /* Opening splash: the name holds the screen while the film loads */
 .splash { position: fixed; inset: 0; z-index: 300; background: var(--bg); display: flex; align-items: center; justify-content: center; transition: opacity .5s ease, visibility .5s; }
