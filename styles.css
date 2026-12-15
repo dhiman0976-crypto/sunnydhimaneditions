@@ -512,3 +512,11 @@ h2 { font-size: clamp(2.3rem, 5vw, 3.9rem); }
 .faq-item { border-top: 1px solid var(--line); padding: 22px 0; }
 .faq-item h3 { font-size: 1.35rem; margin: 0 0 8px; }
 .faq-item p { color: var(--muted); margin: 0; }
+
+/* Overnight wave 1 (2026-12-15): venue marquee */
+.marquee { overflow: hidden; border-block: 1px solid var(--line); padding: 16px 0; background: var(--bg); }
+.marquee-track { display: flex; gap: 28px; width: max-content; animation: marqueeMove 36s linear infinite; align-items: baseline; }
+.marquee-track span { font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: #6d5c33; white-space: nowrap; }
+.marquee-track i { color: var(--accent); font-style: normal; }
+@keyframes marqueeMove { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } .photo-band img { animation: none; } }
