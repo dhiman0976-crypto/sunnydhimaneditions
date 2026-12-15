@@ -469,3 +469,8 @@ html, body { overflow-x: clip; }
 .tier .actions { margin-top: 24px; }
 .fineprint { text-align: center; color: var(--muted); font-size: .92rem; margin-top: 34px; }
 @media (max-width: 760px) { .tiers { grid-template-columns: 1fr; } }
+
+/* Portfolio mosaic: fade only — no sliding or tilting, so columns stay buttery */
+.mosaic figure.reveal { transition: opacity .8s ease-out; transform: none; }
+.mosaic figure:nth-child(odd).reveal, .mosaic figure:nth-child(even).reveal { transform: none; }
+.mosaic figure.reveal.in { transform: none; }

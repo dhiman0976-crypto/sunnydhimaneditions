@@ -126,7 +126,6 @@
   if (fine) {
     const targets = [
       [".trio figure", 9], [".collage", 6], [".tier", 4], [".card", 6],
-      [".mosaic figure", 7],
     ];
     targets.forEach(([sel, max]) => $$(sel).forEach((el) => {
       el.classList.add("d-tilt");
