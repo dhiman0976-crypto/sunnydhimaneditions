@@ -25,6 +25,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=35">
   <link rel="stylesheet" href="depth.css?v=2">
+  <style>
+    /* Portfolio closing band — bigger, framed, alive */
+    .cta-band.cta-big { padding: 150px 0; }
+    .cta-band.cta-big img { animation: heroDrift 18s ease-in-out infinite alternate; }
+    .cta-band.cta-big::after { background: linear-gradient(180deg, rgba(18,15,11,.66), rgba(18,15,11,.42) 45%, rgba(18,15,11,.74)); }
+    .cta-band.cta-big::before { content: ""; position: absolute; inset: 22px; border: 1px solid rgba(230,189,118,.45); z-index: 1; pointer-events: none; }
+    .cta-band.cta-big h2 { font-size: clamp(2.9rem, 6.4vw, 4.8rem); margin-bottom: 20px; }
+    .cta-band.cta-big .cta-lede { font-family: var(--serif); font-size: clamp(1.35rem, 2.6vw, 1.7rem); line-height: 1.4; color: #f7f1e3; max-width: 640px; margin: 0 auto 18px; }
+    .cta-band.cta-big .cta-ghost { background: transparent; border: 1px solid #f3ead9; color: #f3ead9; }
+    .cta-band.cta-big .cta-ghost:hover { background: #f3ead9; border-color: #f3ead9; color: #171207; }
+    .cta-band.cta-big .cta-stats { margin-top: 44px; font-size: .7rem; letter-spacing: .32em; text-transform: uppercase; color: var(--accent-light); }
+    @media (max-width: 640px) { .cta-band.cta-big { padding: 110px 0; } .cta-band.cta-big::before { inset: 12px; } }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -206,13 +219,15 @@
           </div>
         </div>
     </section>
-    <section class="cta-band">
+    <section class="cta-band cta-big">
       <img src="images/DSC00721-cine.jpg" alt="" loading="lazy">
       <div class="wrap narrow">
-        <p class="eyebrow">Begin your inquiry</p>
-        <h2>Like what you see? <em>Good.</em></h2>
-        <p>Bookings are open. I reply myself, usually within 48 hours — and if your date's already gone, I'll tell you that straight too.</p>
-        <div class="actions"><a class="btn light" href="enquire.html">Inquire</a></div>
+        <p class="eyebrow">Still here?</p>
+        <h2>Still scrolling? <em>Good.</em></h2>
+        <p class="cta-lede">That means it worked. Now picture you in these photos — your people, your chaos, your day, shot exactly like this.</p>
+        <p>Bookings are open, and I take four weddings a month. When they're gone, they're gone. I reply myself, usually within 48 hours — and if your date's already taken, I'll tell you that straight too.</p>
+        <div class="actions"><a class="btn light" href="enquire.html">Inquire</a><a class="btn cta-ghost" href="pricing.html">See the prices</a></div>
+        <p class="cta-stats">100+ weddings &nbsp;·&nbsp; 7 years &nbsp;·&nbsp; 6 countries &nbsp;·&nbsp; 4 weddings a month</p>
       </div>
     </section>
   </main>
