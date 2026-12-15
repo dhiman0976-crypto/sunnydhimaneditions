@@ -3,7 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f3ec">
+  <meta name="geo.region" content="CA-ON">
+  <meta name="geo.placename" content="Brampton, Ontario">
+  <meta name="theme-color" content="#0e0c09">
   <title>Wedding Photography Portfolio — Real Wedding Stories | Sunny Dhiman Editions</title>
   <meta name="description" content="Real wedding stories by Sunny Dhiman: Tasnim's Nikah, Haldi and Reception in Mississauga, couple shoots and the dance floor. Luxury editorial wedding photography, Toronto & worldwide.">
   <link rel="canonical" href="https://www.sunnydhimaneditions.com/portfolio.html">
@@ -22,22 +24,26 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=38">
+  <link rel="stylesheet" href="styles.css?v=40">
   <link rel="stylesheet" href="depth.css?v=2">
-  <style>
-    .cta-band.cta-big { padding: 150px 0; }
-    .cta-band.cta-big img { animation: heroDrift 18s ease-in-out infinite alternate; }
-    .cta-band.cta-big::after { background: linear-gradient(180deg, rgba(18,15,11,.66), rgba(18,15,11,.42) 45%, rgba(18,15,11,.74)); }
-    .cta-band.cta-big::before { content: ""; position: absolute; inset: 22px; border: 1px solid rgba(230,189,118,.45); z-index: 1; pointer-events: none; }
-    .cta-band.cta-big h2 { font-size: clamp(2.9rem, 6.4vw, 4.8rem); margin-bottom: 20px; }
-    .cta-band.cta-big .cta-lede { font-family: var(--serif); font-size: clamp(1.35rem, 2.6vw, 1.7rem); line-height: 1.4; color: #f7f1e3; max-width: 640px; margin: 0 auto 18px; }
-    .cta-band.cta-big .cta-ghost { background: transparent; border: 1px solid #f3ead9; color: #f3ead9; }
-    .cta-band.cta-big .cta-ghost:hover { background: #f3ead9; border-color: #f3ead9; color: #171207; }
-    .cta-band.cta-big .cta-stats { margin-top: 44px; font-size: .7rem; letter-spacing: .32em; text-transform: uppercase; color: var(--accent-light); }
-    @media (max-width: 640px) { .cta-band.cta-big { padding: 110px 0; } .cta-band.cta-big::before { inset: 12px; } }
-  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Wedding Photography Portfolio — Real Wedding Stories",
+    "url": "https://www.sunnydhimaneditions.com/portfolio.html",
+    "about": { "@id": "https://www.sunnydhimaneditions.com/#business" },
+    "description": "Full wedding stories by Sunny Dhiman, including Tasnim's Nikah, Haldi and Reception in Mississauga, July 2026."
+  }
+  </script>
 </head>
 <body>
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash-inner">
+      <span class="splash-name">SUNNY DHIMAN</span>
+      <span class="splash-sub">EDITIONS</span>
+    </div>
+  </div>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html"><span class="brand-name">SUNNY DHIMAN</span><span class="brand-sub">EDITIONS</span></a>
@@ -65,7 +71,7 @@
 
     <section style="padding-top:0">
       <div class="wrap">
-        <div class="tabs"><a href="#tasnim">Tasnim — the full story</a><a href="#nikah">Nikah</a><a href="#haldi">Haldi</a><a href="#reception">Reception</a><a href="#couples">Couples</a><a href="#dance">Dance floor</a></div>
+        <nav class="tabs" aria-label="Portfolio stories"><a href="#tasnim">Tasnim — the full story</a><a href="#nikah">Nikah</a><a href="#haldi">Haldi</a><a href="#reception">Reception</a><a href="#couples">Couples</a><a href="#dance">Dance floor</a></nav>
       </div>
 
       <div class="gallery-block" id="tasnim">
@@ -161,6 +167,7 @@
           <figure><img src="images/thumbs/ig-night-street.jpg" data-full="images/ig-night-street.jpg" alt="Couple under a street lamp on a dark city street at night" loading="lazy"><figcaption>Night, a street lamp, and direct flash. My favourite recipe.</figcaption></figure>
         </div>
       </div>
+    </section>
 
     <section class="pin-scroll" aria-label="The dance floor">
       <div class="pin-stage">
@@ -190,6 +197,7 @@
       </div>
     </section>
 
+    <section style="padding-top:0">
       <div class="gallery-block" id="dance">
         <div class="wrap narrow center">
           <h2>Dance floor — <em>the honest part</em></h2>
@@ -209,15 +217,16 @@
       </div>
     </section>
 
-    <section class="cta-band cta-big">
+    <section class="cta-band">
       <img src="images/DSC00721-cine.jpg" alt="" loading="lazy">
       <div class="wrap narrow">
         <p class="eyebrow">Still here?</p>
         <h2>Still scrolling? <em>Good.</em></h2>
         <p class="cta-lede">That means it worked. Now picture you in these photos — your people, your chaos, your day, shot exactly like this.</p>
         <p>Bookings are open, and I take four weddings a month. When they're gone, they're gone. I reply myself, usually within 48 hours — and if your date's already taken, I'll tell you that straight too.</p>
+        <p>What happens next: I reply personally within 48 hours → we talk for 15 minutes → contract + 25% retainer locks your date. That's it.</p>
         <div class="actions"><a class="btn light" href="enquire.html">Inquire</a><a class="btn cta-ghost" href="pricing.html">See the prices</a></div>
-        <p class="cta-stats">100+ weddings &nbsp;·&nbsp; 7 years &nbsp;·&nbsp; 6 countries &nbsp;·&nbsp; 4 weddings a month</p>
+        <p class="cta-stats"><span>100+ weddings</span><span>7 years</span><span>6 countries</span><span>4 weddings a month</span></p>
       </div>
     </section>
   </main>
