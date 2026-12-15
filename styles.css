@@ -1,6 +1,6 @@
 /* ————————————————————————————————————————
    SUNNY DHIMAN EDITIONS — light editorial
-   Moher's white & grain · Luxury Moment's display type & structure
+   Warm paper, clean and flat (no grain, no noise) · Luxury Moment's display type & structure
    ———————————————————————————————————————— */
 :root {
   --bg: #faf7f1;
@@ -30,7 +30,7 @@ img { max-width: 100%; -webkit-user-drag: none; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
-/* Film grain over the paper — visible, like a printed page */
+/* Layout container — background stays clean flat paper, no grain/noise (non-negotiable) */
 
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 26px; }
 .narrow { max-width: 760px; }
@@ -181,6 +181,8 @@ body.hero-in .hero .eyebrow, body.hero-in .hero h1, body.hero-in .hero p, body.h
 .gallery-block { padding: 46px 0 0; }
 .gallery-block h2 { text-align: center; }
 .gallery-story { text-align: center; color: var(--muted); font-family: var(--serif); font-style: italic; font-size: 1.3rem; max-width: 580px; margin: -8px auto 26px; }
+.story-meta { text-align: center; font-size: .72rem; letter-spacing: .3em; text-transform: uppercase; color: var(--accent); margin: 0 auto 18px; }
+.mosaic figcaption { font-family: var(--serif); font-style: italic; font-size: 1.02rem; color: var(--muted); padding: 2px 2px 20px; }
 .mosaic { columns: 2; column-gap: 16px; }
 .mosaic img { width: 100%; margin-bottom: 16px; break-inside: avoid; cursor: zoom-in; display: block; transition: opacity .5s ease; }
 .mosaic img:hover { opacity: .88; }
