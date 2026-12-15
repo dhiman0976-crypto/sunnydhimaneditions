@@ -520,3 +520,19 @@ h2 { font-size: clamp(2.3rem, 5vw, 3.9rem); }
 .marquee-track i { color: var(--accent); font-style: normal; }
 @keyframes marqueeMove { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } .photo-band img { animation: none; } }
+
+/* REBUILD FOUNDATION (2026-12-15, Phase 1): deliberate type + rhythm.
+   One dominant element per screen; gold spent once; air is the luxury. */
+section { padding: clamp(84px, 11vw, 132px) 0; }
+h1 { letter-spacing: -0.015em; }
+h2 { letter-spacing: -0.01em; }
+.eyebrow { letter-spacing: .22em; }
+.btn { transition: transform .35s cubic-bezier(.2,.7,.2,1), background .35s, color .35s, border-color .35s; }
+.btn:hover { transform: translateY(-2px); }
+.story-card img { transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.story-card:hover img { transform: scale(1.035); }
+.trio figure img { transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.trio figure:hover img { transform: scale(1.03); }
+::selection { background: #a5854e; color: #fff8ea; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.photo-band img { filter: none; }
