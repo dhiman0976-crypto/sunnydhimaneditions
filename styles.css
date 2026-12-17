@@ -146,7 +146,7 @@ p{margin:0 0 1.1em}
 
 /* ————— Travel / quote / CTA bands ————— */
 .travel-sec{background:var(--paper2)}
-.quote-band{position:relative;padding:clamp(64px,8vw,96px) 0;color:var(--cream);overflow:hidden}
+.quote-band{position:relative;padding:clamp(110px,14vw,170px) 0;color:var(--cream);overflow:hidden}
 .quote-band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.42)}
 .quote-band .wrap{position:relative;z-index:1}
 .quote-band .eyebrow{color:var(--gold-bright)}
@@ -163,11 +163,11 @@ p{margin:0 0 1.1em}
 .cta-stats{display:flex;gap:44px;flex-wrap:wrap;margin-top:36px;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(243,234,217,.7)}
 
 /* ————— Ring (signature carousel) ————— */
-.ring-sec{background:var(--stage);color:var(--cream);overflow:hidden;padding-bottom:44px}
+.ring-sec{background:var(--stage);color:var(--cream);overflow:hidden}
 .ring-sec h2{color:var(--cream)}
 .ring-sec .eyebrow{color:var(--gold-bright)}
 .ring-head{text-align:center;margin-bottom:20px}
-.ring-scene{perspective:1600px;display:flex;justify-content:center;padding:30px 0 10px;overflow:hidden}
+.ring-scene{perspective:1600px;display:flex;justify-content:center;padding:30px 0 10px}
 .ring{position:relative;width:300px;height:380px;transform-style:preserve-3d}
 .ring-card{position:absolute;inset:0;padding:0;border:0;background:none;cursor:pointer}
 .ring-card img{width:100%;height:100%;object-fit:cover;border:1px solid rgba(243,234,217,.25)}

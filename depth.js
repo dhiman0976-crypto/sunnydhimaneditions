@@ -68,7 +68,7 @@
     let radius = 0;
     const layout = () => {
       const w = scene.offsetWidth;
-      radius = Math.round(Math.min((w / 2) / Math.tan(Math.PI / n), 620) * 1.12);
+      radius = Math.round((w / 2) / Math.tan(Math.PI / n) * 1.12);
       cards.forEach((c, i) => { c.style.transform = `rotateY(${i * step}deg) translateZ(${radius}px)`; });
     };
     layout();
