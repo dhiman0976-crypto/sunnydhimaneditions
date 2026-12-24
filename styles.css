@@ -248,6 +248,7 @@ p{margin:0 0 1.1em}
 .perks .card b{font-family:var(--serif);font-size:1.3rem;font-weight:500}
 
 /* ————— About (dusk theme, page-scoped) ————— */
+.about-page .collage img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
 .about-page{background:#12140e;color:#f2e9d8}
 .about-page h1,.about-page h2,.about-page h3{color:#f2e9d8}
 .about-page .site-header{background:rgba(18,20,14,.94);border-color:rgba(242,233,216,.14)}

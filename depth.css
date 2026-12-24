@@ -56,7 +56,7 @@
 }
 .ring { position: absolute; inset: 0; transform-style: preserve-3d; will-change: transform; }
 .ring-card { position: absolute; inset: 0; display: block; padding: 0; border: 0; background: #14110d; cursor: zoom-in; backface-visibility: hidden; }
-.ring-card img { width: 100%; height: 100%; object-fit: cover; display: block; box-shadow: 0 30px 60px rgba(0, 0, 0, .5); }
+.ring-card img { width: 100%; height: 100%; object-fit: contain; background: #14110d; display: block; box-shadow: 0 30px 60px rgba(0, 0, 0, .5); }
 .ring-card::after { content: ""; position: absolute; inset: 0; background: #0e0b08; opacity: var(--shade, 0); pointer-events: none; transition: opacity .2s; }
 .ring-foot { position: absolute; bottom: clamp(26px, 6vh, 60px); left: 0; right: 0; z-index: 3; text-align: center; }
 .ring-foot .text-link { color: var(--accent-light); border-color: var(--accent); }
